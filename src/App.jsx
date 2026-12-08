@@ -30,7 +30,7 @@ export default function App() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#20747F' }}>
+      <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#2A8085' }}>
         <p className="text-white text-lg">Laden…</p>
       </div>
     );
@@ -38,7 +38,7 @@ export default function App() {
 
   if (error) {
     return (
-      <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#20747F' }}>
+      <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#2A8085' }}>
         <p className="text-white text-lg">Privacybeleid kon niet worden geladen.</p>
       </div>
     );
@@ -59,7 +59,7 @@ export default function App() {
 
 function OverviewPage({ policies }) {
   return (
-    <div className="min-h-screen py-10 px-4 sm:px-6 lg:px-8 font-sans" style={{ backgroundColor: '#20747F' }}>
+    <div className="min-h-screen py-10 px-4 sm:px-6 lg:px-8 font-sans" style={{ backgroundColor: '#2A8085' }}>
       <div className="max-w-2xl mx-auto">
         <div className="flex justify-center mb-8">
           <Shield size={48} className="text-white opacity-80" />
@@ -98,7 +98,7 @@ function PolicyPage({ policy }) {
   const content = language === 'nl' ? policy.inhoud_nl : (policy.inhoud_en || policy.inhoud_nl);
 
   return (
-    <div className="min-h-screen py-10 px-4 sm:px-6 lg:px-8 font-sans" style={{ backgroundColor: '#20747F' }}>
+    <div className="min-h-screen py-10 px-4 sm:px-6 lg:px-8 font-sans" style={{ backgroundColor: '#2A8085' }}>
       <div className="max-w-4xl mx-auto">
 
         {/* Terug + taalwisselaar */}
@@ -132,7 +132,7 @@ function PolicyPage({ policy }) {
             />
             <a
               href="mailto:Info@cafetheaterfestival.nl"
-              className="inline-flex items-center gap-2 bg-[#20747F] text-white px-5 py-2 rounded-lg hover:bg-[#1a5f68] transition-colors mt-8"
+              className="inline-flex items-center gap-2 bg-[#2A8085] text-white px-5 py-2 rounded-lg hover:bg-[#1a5f68] transition-colors mt-8"
             >
               <Mail size={18} />
               Info@cafetheaterfestival.nl
@@ -149,7 +149,7 @@ function PolicyPage({ policy }) {
 
 function NotFound() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center gap-4" style={{ backgroundColor: '#20747F' }}>
+    <div className="min-h-screen flex flex-col items-center justify-center gap-4" style={{ backgroundColor: '#2A8085' }}>
       <p className="text-white text-xl font-semibold">Privacyverklaring niet gevonden.</p>
       <a href="/" className="text-white/70 hover:text-white underline text-sm">← Terug naar overzicht</a>
     </div>
