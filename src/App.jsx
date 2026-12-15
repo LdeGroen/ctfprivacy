@@ -131,11 +131,11 @@ function PolicyPage({ policy }) {
               dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(content || '') }}
             />
             <a
-              href="mailto:Info@cafetheaterfestival.nl"
+              href="mailto:privacy@cafetheaterfestival.nl"
               className="inline-flex items-center gap-2 bg-[#2A8085] text-white px-5 py-2 rounded-lg hover:bg-[#1a5f68] transition-colors mt-8"
             >
               <Mail size={18} />
-              Info@cafetheaterfestival.nl
+              privacy@cafetheaterfestival.nl
             </a>
           </div>
           <div className="bg-slate-50 px-8 py-4 text-center text-slate-500 text-sm border-t border-slate-100">
