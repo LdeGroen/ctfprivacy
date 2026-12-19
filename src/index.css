@@ -17,3 +17,15 @@
     border-color: var(--color-gray-200, currentcolor);
   }
 }
+
+/*
+  Tailwind 4 zet cursor: pointer niet meer op knoppen; Tailwind 3 deed dat
+  wel. Apps op ctf-ui krijgen dit via 'ctf-ui/tailwind.css'; deze app
+  gebruikt ctf-ui niet.
+*/
+@layer base {
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
